@@ -1,4 +1,7 @@
 # Grung
+* Amphibious
+* Poison-Touched
+* Poison Skin
 # Elf
 # Dwarf
 # Kobold
