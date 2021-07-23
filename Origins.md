@@ -1,4 +1,6 @@
-# Grung
+<details>
+<summary>#Grung</summary>
+<br>
 ### **Hold Breath**
 Press secondary while underwater to hold your breath for 5 minutes.
 ### **Poison-Touched**
@@ -15,6 +17,8 @@ You may break blocks underwater as others do on land.
 Your underwater speed is increased.
 ### **Like Water**
 When underwater, you do not sink to the ground unless you want to.
+</details>
+
 
 # Elf
 # Dwarf
@@ -23,3 +27,5 @@ When underwater, you do not sink to the ground unless you want to.
 # Treant
 # Orc
 # Fangle
+
+
