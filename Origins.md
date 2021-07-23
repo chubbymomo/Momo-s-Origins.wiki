@@ -1,23 +1,56 @@
+# Grung
 <details>
-<summary>Grung</summary>
+<summary>Hold Breath</summary>
 <br>
-Hold Breath
 Press secondary while underwater to hold your breath for 5 minutes.
-Poison-Touched
+</details>
+
+<details>
+<summary>Poison-Touched</summary>
+<br>
 Grung are known for their slimy skin which, on contact applies a poison effect.
-Poison Skin
+</details>
+
+<details>
+<summary>Poison Skin</summary>
+<br>
 As a Frogman your skin is poisonous.
-Sticky
+</details>
+
+<details>
+<summary>Sticky</summary>
+<br>
 Because of the slime on your skin, you're slow on land.
-Wet Eyes
+</details>
+
+<details>
+<summary>Wet Eyes</summary>
+<br>
 Your vision underwater is perfect.
-Aqua Affinity
+</details>
+
+<details>
+<summary>Aqua Affinity</summary>
+<br>
 You may break blocks underwater as others do on land.
-Fins
+</details>
+
+
+<details>
+<summary>Fins</summary>
+<br>
 Your underwater speed is increased.
-Like Water
+</details>
+
+<details>
+<summary>Like Water</summary>
+<br>
 When underwater, you do not sink to the ground unless you want to.
 </details>
+
+
+
+
 
 
 # Elf
