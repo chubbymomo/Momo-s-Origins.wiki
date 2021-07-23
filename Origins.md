@@ -263,24 +263,6 @@ With your Crocodile ancestry, you have the ability to use your main ability key 
 </details>
 
 <details>
-<summary>Dragon Eyes</summary>
-<br>
-Through the eyes of a dragon, you can see under lava.
-</details>
-
-<details>
-<summary>Fast Swimmer</summary>
-<br>
-Fangle are known for their swiftness in water, they are one of the fastest natural swimmers, but they can only hold their breath for a standard amount of time.
-</details>
-
-<details>
-<summary>Fire Immunity</summary>
-<br>
-Fire Immunity
-</details>
-
-<details>
 <summary>Scales</summary>
 <br>
 Your hard scales give you extra armor.
@@ -290,5 +272,11 @@ Your hard scales give you extra armor.
 <summary>Tired Swimmer</summary>
 <br>
 Fangle are expert swimmers, but it puts a strain on their bodies, requiring more hunger to swim.
+</details>
+
+<details>
+<summary>Chameleon</summary>
+<br>
+When you hold shift for more than three seconds, you gain invisibility for as long as you're sneaking.
 </details>
 
