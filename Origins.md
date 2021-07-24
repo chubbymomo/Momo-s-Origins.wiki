@@ -149,7 +149,7 @@ When you are in any extreme temperature you gain a ravenous hunger.
 <details>
 <summary>Insulating Fur</summary>
 <br>
-Your fur allows you to bear extreme temperatures.
+Your fur allows you to bear extreme cold temperatures.
 </details>
 
 # Gnome
